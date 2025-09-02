@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="Desert.css">
+        <header class="navbar">
+  <div class="logo">
+    <img src="https://cdn.vectorstock.com/i/500p/07/44/crossed-guns-gun-shop-emblem-vector-33620744.jpg" alt="G-GUNS" />
+    <span>G-GUNS</span>
+  </div>
+<div class="search-container">
+  <span class="icon" onclick="toggleSearch()">🔍</span>
+  <input type="text" id="searchInput" placeholder="Поиск..." />
+  <button id="searchBtn" onclick="searchGuns()">Поиск</button>
+</div>
+    <span class="icon">🛒 <span class="cart-count">0</span></span>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <hr>
+<div class="filter-in-menu">
+  <h3>Фильтр оружия</h3>
+<script>
+function toggleSearch() {
+  const input = document.getElementById("searchInput");
+  if (input.style.display === "none" || input.style.display === "") {
+    input.style.display = "inline-block";
+    input.focus(); // автофокус при открытии
+  } else {
+    input.style.display = "none";
+  }
+}
+
+function searchGuns() {
+  const input = document.getElementById("searchInput").value.toLowerCase();
+  const weapons = document.querySelectorAll(".weapons .weapon");
+
+  weapons.forEach(weapon => {
+    const name = weapon.dataset.name.toLowerCase();
+    if (name.includes(input)) {
+      weapon.style.display = "block";
+    } else {
+      weapon.style.display = "none";
+    }
+  });
+}
+</script>
+  <label>Тип:</label>
+  <select id="typeSelect">
+    <option value="">Все</option>
+    <option value="Sniper">Sniper</option>
+    <option value="pistol">Pistol</option>
+    <option value="Assault Rifles">Assault Rifles</option>
+  </select>
+  <label>Модель</label>
+  <select id="Modelselecct">
+    <option value="">Все</option>
+    <option value="Barret_M82">Barret_M82</option>
+    <option value="Desert-Eagle">Desert-Eagle</option>
+    <option value="AK-74">AK-74s</option>
+    <option value="AK-74">AK-74M</option>
+  </select>
+
+  <label>Калибр:</label>
+  <select id="caliberSelect">
+    <option value="">Все</option>
+    <option value="9mm">9mm</option>
+    <option value="5.45mm">5.45mm</option>
+    <option value="7.62mm">7.62mm</option>
+    <option value=".50 bmg">.50 BMG</option>
+  </select>
+
+  <button onclick="filterByTypeAndCaliber()">Фильтровать</button>
+</div>
+
+</header>
+
+<nav class="menu" id="Menu">
+  <a href="#">DEALS</a>
+  <a href="#">GUNS</a>
+  <a href="#">USED GUNS</a>
+  <a href="#">SUPPRESSORS</a>
+  <a href="#">AMMO</a>
+  <a href="#">ACCESSORIES</a>
+  <a href="#">SHOP LOCAL</a>
+  <a href="#">SIGN IN</a>
+</nav>
+<body>
+  <p><h1>Desert Eagle</h1></p>
+  <h3>🔫 Desert Eagle – легендарный пистолет
+Desert Eagle — это крупнокалиберный самозарядный пистолет, известный своей мощной отдачей, уникальным дизайном и культовым статусом в фильмах и видеоиграх.
+<br>
+<br>
+📌 Основная информация:
+Производитель:
+Magnum Research (США), Israel Military Industries / Israel Weapon Industries (IMI/IWI – Израиль)
+
+Год начала производства:
+1983
+
+Тип:
+Самозарядный пистолет
+
+Применение:
+Спортивная стрельба, коллекционирование, охота. В армии почти не используется из-за размеров и веса.
+<br>
+<br>
+🔍 Технические характеристики (версии .50 AE):
+Характеристика	Значение
+Калибр	.50 AE (Action Express), .44 Magnum, .357 Magnum
+Длина	270 мм (в зависимости от версии)
+Длина ствола	152 мм (6 дюймов) — стандарт
+Вес (без патронов)	2.0 кг (в версии .50 AE)
+Ёмкость магазина	7 патронов (.50 AE), 8 (.44 Magnum), 9 (.357 Magnum)
+Скорость пули	до 470 м/с (.50 AE)
+Принцип действия	Газоотводная автоматика с поворотным затвором (аналогично автоматам)
+<br>
+<br>
+💡 Особенности:
+Использует газоотводную автоматику, что крайне необычно для пистолетов (обычно применяется в винтовках и автоматах).
+
+Очень высокая мощность и отдача — требует крепкого хвата.
+
+Превосходная точность для крупнокалиберного оружия.
+
+Доступен в различных цветах и отделках: черный, хром, золото, никель и др.
+<br>
+<br>
+📦 Версии:
+Mark I – первая версия.
+
+Mark VII – улучшенный вариант, сменные стволы, лучший спуск.
+
+Mark XIX – самая распространённая и современная версия, поддерживает быструю замену стволов под разные калибры.</h3>
+<p><img src="https://www.19fortyfive.com/wp-content/uploads/2021/09/Desert-Eagle.jpg" class="gun-img"></p>
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbrgy61cu-6wXyWWTldsSyBTQE2HDJ4tiGNw&s" class="gun2-img">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3BU0VWHXGzTc7XuEP8wJsJm8cCyRmmnyHMA&s" class="gun2-img">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSXlTuij97cyyoHBqVgS020oabLz0-rBaGjQ&s" class="gun2-img">
+     <br>
+     <br>
+     <br>
+     <h2>Price: 2000$</h2>
+     <label></label>
+<select id="typeSelect">
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+  <option value="6">6</option>
+  <option value="7">7</option>
+  <option value="8">8</option>
+  <option value="9">9</option>
+  <option value="10">10</option>
+</select>
+     <button class="sumbit">ADD TO CARD</button>
+</body>
+<script src="javascrip/Desert.js"></script>
+
+    </head>

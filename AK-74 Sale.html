@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="AK-74 Sale.css">
+        <header class="navbar">
+  <div class="logo">
+    <img src="https://cdn.vectorstock.com/i/500p/07/44/crossed-guns-gun-shop-emblem-vector-33620744.jpg" alt="G-GUNS" />
+    <span>G-GUNS</span>
+  </div>
+<div class="search-container">
+  <span class="icon" onclick="toggleSearch()">🔍</span>
+  <input type="text" id="searchInput" placeholder="Поиск..." />
+  <button id="searchBtn" onclick="searchGuns()">Поиск</button>
+</div>
+    <span class="icon">🛒 <span class="cart-count">0</span></span>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <hr>
+<div class="filter-in-menu">
+  <h3>Фильтр оружия</h3>
+<script>
+function toggleSearch() {
+  const input = document.getElementById("searchInput");
+  if (input.style.display === "none" || input.style.display === "") {
+    input.style.display = "inline-block";
+    input.focus(); // автофокус при открытии
+  } else {
+    input.style.display = "none";
+  }
+}
+
+function searchGuns() {
+  const input = document.getElementById("searchInput").value.toLowerCase();
+  const weapons = document.querySelectorAll(".weapons .weapon");
+
+  weapons.forEach(weapon => {
+    const name = weapon.dataset.name.toLowerCase();
+    if (name.includes(input)) {
+      weapon.style.display = "block";
+    } else {
+      weapon.style.display = "none";
+    }
+  });
+}
+</script>
+  <label>Тип:</label>
+  <select id="typeSelect">
+    <option value="">Все</option>
+    <option value="Sniper">Sniper</option>
+    <option value="pistol">Pistol</option>
+    <option value="Assault Rifles">Assault Rifles</option>
+  </select>
+  <label>Модель</label>
+  <select id="Modelselecct">
+    <option value="">Все</option>
+    <option value="Barret_M82">Barret_M82</option>
+    <option value="Desert-Eagle">Desert-Eagle</option>
+    <option value="AK-74">AK-74s</option>
+    <option value="AK-74">AK-74M</option>
+  </select>
+
+  <label>Калибр:</label>
+  <select id="caliberSelect">
+    <option value="">Все</option>
+    <option value="9mm">9mm</option>
+    <option value="5.45mm">5.45mm</option>
+    <option value="7.62mm">7.62mm</option>
+    <option value=".50 bmg">.50 BMG</option>
+  </select>
+
+  <button onclick="filterByTypeAndCaliber()">Фильтровать</button>
+</div>
+
+</header>
+
+<nav class="menu" id="Menu">
+  <a href="#">DEALS</a>
+  <a href="#">GUNS</a>
+  <a href="#">USED GUNS</a>
+  <a href="#">SUPPRESSORS</a>
+  <a href="#">AMMO</a>
+  <a href="#">ACCESSORIES</a>
+  <a href="#">SHOP LOCAL</a>
+  <a href="#">SIGN IN</a>
+</nav>
+<body>
+  <p><h1>AK-74</h1></p>
+  <p><h3>🔫 Общая информация
+Название: АК-74 (Автомат Калашникова 1974 года)
+
+Тип: Штурмовая винтовка (Assault Rifle)
+
+Разработан: Михаил Калашников
+
+Принят на вооружение: 1974 год
+
+Производство: Ижевский машиностроительный завод (Ижмаш), Россия
+<br>
+<br>
+⚙️ Технические характеристики
+Характеристика	Значение
+Калибр	5,45×39 мм
+Принцип действия	Отвод пороховых газов, поворотный затвор
+Темп стрельбы	~600 выстрелов в минуту
+Начальная скорость пули	~900 м/с
+Дальность прицельной стрельбы	до 500 м
+Масса (без патронов)	~3.07 кг
+Масса с полным магазином	~3.6 кг
+Длина оружия	940 мм (со штатным прикладом)
+Длина ствола	415 мм
+Магазин	30 патронов (обычно), возможны 45
+<br>
+<br>
+💡 Особенности конструкции
+Уменьшенный калибр по сравнению с АКМ (5.45мм вместо 7.62мм)
+
+Пластиковый магазин (оранжевого или черного цвета)
+
+Меньшая отдача и вес по сравнению с предыдущими версиями
+
+Отличная надежность в любых условиях
+
+Эффективен на средних дистанциях
+<br>
+<br>
+🔄 Модификации
+АКС-74 — с откидным металлическим прикладом
+
+АК-74М — модернизированная версия с черным пластиковым прикладом, планками для прицелов, складной приклад
+
+АК-74Н — с креплением для ночных прицелов
+
+АК-105 — укороченный вариант для спецподразделений
+<br>
+<br>
+⚔️ Использование
+Активно применялся в Афганской войне (1979–1989)
+
+Используется армиями России, стран СНГ, а также экспортировался в другие страны
+
+На базе АК-74 разработаны многие современные автоматы: АК-74М, АК-103, АК-12 и др.</h3></p>
+<p><img src="https://sprotyvg7.com.ua/wp-content/uploads/2022/05/%D0%90%D0%9A-74-%D0%9F%D0%BE%D1%81%D1%82-%D0%A4%D0%91-2048%D1%852048-1024x1024.png" class="gun-img"></p>
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAd41zmISAc-bjvAf63IurSYYopwQCExRq5A&s" class="gun2-img">
+     <img src="https://img.goodfon.ru/wallpaper/big/5/49/kalashnikov-oruzhie-ak-74-avtomat-ak-assault-rifle-weapon.webp" class="gun2-img">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGyWhHErJ_MAlk_TzA74e2_nQel6qMZc3VRg&s" class="gun2-img">
+     <br>
+     <br>
+     <br>
+     <h2>Price: 3500$</h2>
+     <label></label>
+<select id="typeSelect">
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+  <option value="6">6</option>
+  <option value="7">7</option>
+  <option value="8">8</option>
+  <option value="9">9</option>
+  <option value="10">10</option>
+</select>
+     <button class="sumbit">ADD TO CARD</button>
+</body>
+<script src="javascrip/AK-74 Sale.js"></script>
+
+    </head>
+
+

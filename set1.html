@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="set1.css">
+        <header class="navbar">
+  <div class="logo">
+    <img src="https://cdn.vectorstock.com/i/500p/07/44/crossed-guns-gun-shop-emblem-vector-33620744.jpg" alt="G-GUNS" />
+    <span>G-GUNS</span>
+  </div>
+<div class="search-container">
+  <span class="icon" onclick="toggleSearch()">🔍</span>
+  <input type="text" id="searchInput" placeholder="Поиск..." />
+  <button id="searchBtn" onclick="searchGuns()">Поиск</button>
+</div>
+    <span class="icon">🛒 <span class="cart-count">0</span></span>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <hr>
+<div class="filter-in-menu">
+  <h3>Фильтр оружия</h3>
+<script>
+function toggleSearch() {
+  const input = document.getElementById("searchInput");
+  if (input.style.display === "none" || input.style.display === "") {
+    input.style.display = "inline-block";
+    input.focus(); // автофокус при открытии
+  } else {
+    input.style.display = "none";
+  }
+}
+
+function searchGuns() {
+  const input = document.getElementById("searchInput").value.toLowerCase();
+  const weapons = document.querySelectorAll(".weapons .weapon");
+
+  weapons.forEach(weapon => {
+    const name = weapon.dataset.name.toLowerCase();
+    if (name.includes(input)) {
+      weapon.style.display = "block";
+    } else {
+      weapon.style.display = "none";
+    }
+  });
+}
+</script>
+  <label>Тип:</label>
+  <select id="typeSelect">
+    <option value="">Все</option>
+    <option value="Sniper">Sniper</option>
+    <option value="pistol">Pistol</option>
+    <option value="Assault Rifles">Assault Rifles</option>
+  </select>
+  <label>Модель</label>
+  <select id="Modelselecct">
+    <option value="">Все</option>
+    <option value="Barret_M82">Barret_M82</option>
+    <option value="Desert-Eagle">Desert-Eagle</option>
+    <option value="AK-74">AK-74s</option>
+    <option value="AK-74">AK-74M</option>
+  </select>
+
+  <label>Калибр:</label>
+  <select id="caliberSelect">
+    <option value="">Все</option>
+    <option value="9mm">9mm</option>
+    <option value="5.45mm">5.45mm</option>
+    <option value="7.62mm">7.62mm</option>
+    <option value=".50 bmg">.50 BMG</option>
+  </select>
+
+  <button onclick="filterByTypeAndCaliber()">Фильтровать</button>
+</div>
+
+</header>
+
+<nav class="menu" id="Menu">
+  <a href="#">DEALS</a>
+  <a href="#">GUNS</a>
+  <a href="#">USED GUNS</a>
+  <a href="#">SUPPRESSORS</a>
+  <a href="#">AMMO</a>
+  <a href="#">ACCESSORIES</a>
+  <a href="#">SHOP LOCAL</a>
+  <a href="#">SIGN IN</a>
+</nav>
+
+    </head>
+    <body>
+        <p class="military-text"><h1>Добро пожаловать, Солдат!</h1></p>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <p>добро пожаловать на сайт G-GUNS регистриуйте на сайт для входа</p>
+        <p>ведите имя</p>
+        <input>
+        <p>ведите фамилию</p>
+        <input>
+        <p>ведите номер</p>
+        <input>
+        <p><input type="submit"></p>
+        <table>
+            <caption><h2>In Stock</h2></caption>
+            <tr>
+                <th>gun name</th>
+                <th>type</th>
+                <th>sale</th>
+            </tr>
+                <th>barrett m82</th>
+                <th>Sniper</th>
+                <th>7500$</th>
+            </tr>
+            <tr>
+                <th>desert eagle 50 bmg</th>
+                <th>pistol</th>
+                <th>2000$</th>
+            </tr>
+            <tr>
+                <th>ak-74 7,62</th>
+                <th>Assault Rifles</th>
+                <th>3500$</th>
+            </tr>
+        </table>
+        <div>
+    <p><h1>AK-74-7,62mm</h1></p>
+    <a href="file:///C:/Users/User%20PC/.vscode/python/AK-74%20Sale.html">
+        <img src="https://sprotyvg7.com.ua/wp-content/uploads/2022/05/%D0%90%D0%9A-74-%D0%9F%D0%BE%D1%81%D1%82-%D0%A4%D0%91-2048%D1%852048-1024x1024.png"class="gun-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAd41zmISAc-bjvAf63IurSYYopwQCExRq5A&s" class="gun-img">
+        <img src="https://img.goodfon.ru/wallpaper/big/5/49/kalashnikov-oruzhie-ak-74-avtomat-ak-assault-rifle-weapon.webp" class="gun-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGyWhHErJ_MAlk_TzA74e2_nQel6qMZc3VRg&s" class="gun-img">
+    </a>
+    <p><h1>BARRETT m82</h1></p>
+    <a href="file:///C:/Users/User%20PC/.vscode/python/barrett.html">   
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKL2oNAjYE-IStTZo-3lWYpP9BwBBCxXwLsA&s" class="gun-img">
+        <img src="https://nationalinterest.org/wp-content/uploads/2021/12/Barret_M82_0.jpg" class="gun-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr_c902pG8w5gy34-I00S2A2Yv9am4BFJfFg&s" class="gun-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR62Y9VOQsykICtpuEBv0XexObDj22yK6ucdA&s" class="gun-img">
+    </a>
+    <h1><p>Desert Eagle</p></h1>
+     <a href="file:///C:/Users/User%20PC/.vscode/python/Desert.html"> 
+        <img src="https://www.19fortyfive.com/wp-content/uploads/2021/09/Desert-Eagle.jpg" class="gun-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbrgy61cu-6wXyWWTldsSyBTQE2HDJ4tiGNw&s" class="gun-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3BU0VWHXGzTc7XuEP8wJsJm8cCyRmmnyHMA&s" class="gun-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSXlTuij97cyyoHBqVgS020oabLz0-rBaGjQ&s" class="gun-img">
+    </a>
+    <h2>Фильтр оружия</h2>
+
+<label>Название:</label>
+<input type="text" id="nameInput" placeholder="например: ak">
+
+<label>Тип:</label>
+<select id="typeSelect">
+  <option value="">Все</option>
+  <option value="Sniper">Sniper</option>
+  <option value="pistol">Pistol</option>
+  <option value="Assault Rifles">Assault Rifles</option>
+</select>
+
+<label>Макс. цена ($):</label>
+<input type="number" id="priceInput" placeholder="например: 4000">
+
+<button onclick="filterGuns()">Фильтровать</button>
+
+<br><br>
+
+<table id="gunsTable" border="1">
+  <tr>
+    <th>gun name</th>
+    <th>type</th>
+    <th>sale</th>
+  </tr>
+  <tr>
+    <td>barrett m82</td>
+    <td>Sniper</td>
+    <td>7500</td>
+  </tr>
+  <tr>
+    <td>desert eagle 50 bmg</td>
+    <td>pistol</td>
+    <td>2000</td>
+  </tr>
+  <tr>
+    <td>ak-74 7,62</td>
+    <td>Assault Rifles</td>
+    <td>3500</td>
+  </tr>
+</table>
+
+<script>
+function filterGuns() {
+  const nameInput = document.getElementById("nameInput").value.toLowerCase();
+  const typeSelect = document.getElementById("typeSelect").value.toLowerCase();
+  const priceInput = parseInt(document.getElementById("priceInput").value);
+
+  const table = document.getElementById("gunsTable");
+  const tr = table.getElementsByTagName("tr");
+
+  for (let i = 1; i < tr.length; i++) {
+    const name = tr[i].getElementsByTagName("td")[0].textContent.toLowerCase();
+    const type = tr[i].getElementsByTagName("td")[1].textContent.toLowerCase();
+    const price = parseInt(tr[i].getElementsByTagName("td")[2].textContent);
+
+    const matchName = name.includes(nameInput);
+    const matchType = typeSelect === "" || type === typeSelect;
+    const matchPrice = isNaN(priceInput) || price <= priceInput;
+
+    if (matchName && matchType && matchPrice) {
+      tr[i].style.display = "";
+    } else {
+      tr[i].style.display = "none";
+    }
+  }
+}
+</script>
+      <script src="javascrip/set1.js"></script>
+      <h2>Выберите оружие:</h2>
+<select id="weaponFilter" onchange="filterWeapons()">
+  <option value="all">Показать всё</option>
+  <option value="ak-74">AK-74</option>
+  <option value="barrett">Barrett M82</option>
+  <option value="deagle">Desert Eagle</option>
+</select>
+
+<div class="weapons">
+  <div class="weapon" data-name="ak-74">
+    <h3>AK-74</h3>
+    <img src="https://img.goodfon.ru/wallpaper/big/5/49/kalashnikov-oruzhie-ak-74-avtomat-ak-assault-rifle-weapon.webp" width="300">
+  </div>
+
+  <div class="weapon" data-name="barrett">
+    <h3>Barrett M82</h3>
+    <img src="https://nationalinterest.org/wp-content/uploads/2021/12/Barret_M82_0.jpg" width="300">
+  </div>
+
+  <div class="weapon" data-name="deagle">
+    <h3>Desert Eagle</h3>
+    <img src="https://www.19fortyfive.com/wp-content/uploads/2021/09/Desert-Eagle.jpg" width="300">
+  </div>
+</div>
+     <script src="javascrip/set1.js"></script>
+     <div class="submenu" id="gunsSub">
+  <a href="#" onclick="filterByType('Assault Rifles')">Assault Rifles</a>
+  <a href="#" onclick="filterByType('Sniper')">Sniper Rifles</a>
+  <a href="#" onclick="filterByType('pistol')">Handguns</a>
+</div>
+
+<div class="submenu" id="ammoSub">
+  <a href="#" onclick="filterByAmmo('9mm')">9mm</a>
+  <a href="#" onclick="filterByAmmo('7.62mm')">7.62mm</a>
+  <a href="#" onclick="filterByAmmo('.50 bmg')">.50 BMG</a>
+</div>
+
+    </body>
+</html>

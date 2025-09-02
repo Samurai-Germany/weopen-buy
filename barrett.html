@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="barrett.css">
+        <header class="navbar">
+  <div class="logo">
+    <img src="https://cdn.vectorstock.com/i/500p/07/44/crossed-guns-gun-shop-emblem-vector-33620744.jpg" alt="G-GUNS" />
+    <span>G-GUNS</span>
+  </div>
+<div class="search-container">
+  <span class="icon" onclick="toggleSearch()">🔍</span>
+  <input type="text" id="searchInput" placeholder="Поиск..." />
+  <button id="searchBtn" onclick="searchGuns()">Поиск</button>
+</div>
+    <span class="icon">🛒 <span class="cart-count">0</span></span>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <hr>
+<div class="filter-in-menu">
+  <h3>Фильтр оружия</h3>
+<script>
+function toggleSearch() {
+  const input = document.getElementById("searchInput");
+  if (input.style.display === "none" || input.style.display === "") {
+    input.style.display = "inline-block";
+    input.focus(); // автофокус при открытии
+  } else {
+    input.style.display = "none";
+  }
+}
+
+function searchGuns() {
+  const input = document.getElementById("searchInput").value.toLowerCase();
+  const weapons = document.querySelectorAll(".weapons .weapon");
+
+  weapons.forEach(weapon => {
+    const name = weapon.dataset.name.toLowerCase();
+    if (name.includes(input)) {
+      weapon.style.display = "block";
+    } else {
+      weapon.style.display = "none";
+    }
+  });
+}
+</script>
+  <label>Тип:</label>
+  <select id="typeSelect">
+    <option value="">Все</option>
+    <option value="Sniper">Sniper</option>
+    <option value="pistol">Pistol</option>
+    <option value="Assault Rifles">Assault Rifles</option>
+  </select>
+  <label>Модель</label>
+  <select id="Modelselecct">
+    <option value="">Все</option>
+    <option value="Barret_M82">Barret_M82</option>
+    <option value="Desert-Eagle">Desert-Eagle</option>
+    <option value="AK-74">AK-74s</option>
+    <option value="AK-74">AK-74M</option>
+  </select>
+
+  <label>Калибр:</label>
+  <select id="caliberSelect">
+    <option value="">Все</option>
+    <option value="9mm">9mm</option>
+    <option value="5.45mm">5.45mm</option>
+    <option value="7.62mm">7.62mm</option>
+    <option value=".50 bmg">.50 BMG</option>
+  </select>
+
+  <button onclick="filterByTypeAndCaliber()">Фильтровать</button>
+</div>
+
+</header>
+
+<nav class="menu" id="Menu">
+  <a href="#">DEALS</a>
+  <a href="#">GUNS</a>
+  <a href="#">USED GUNS</a>
+  <a href="#">SUPPRESSORS</a>
+  <a href="#">AMMO</a>
+  <a href="#">ACCESSORIES</a>
+  <a href="#">SHOP LOCAL</a>
+  <a href="#">SIGN IN</a>
+</nav>
+<body>
+  <p><h1>Barrett m82</h1></p>
+  <h3>🔫 Общая информация
+Название: Barrett M82 / M107
+
+Тип: Снайперская винтовка, крупнокалиберная / антиматериальная винтовка
+
+Разработчик: Ronnie Barrett
+
+Производитель: Barrett Firearms Manufacturing (США)
+
+Страна: США
+
+Год разработки: 1982
+
+Принята на вооружение: 1990-е годы (армия США и НАТО)
+<br>
+<br>
+⚙️ Технические характеристики
+Характеристика	Значение
+Калибр	.50 BMG (12.7×99 мм НАТО)
+Тип действия	Полуавтоматическая, отдача ствола
+Темп стрельбы	~40-60 выстрелов в минуту (ручной режим)
+Начальная скорость пули	~853 м/с
+Дальность стрельбы	Эффективная: ~1800 м, максимум: 2500+ м
+Масса (без патронов)	~14 кг (M82A1)
+Длина оружия	~1448 мм (с глушителем — до 1500+ мм)
+Длина ствола	737 мм (29 дюймов)
+Магазин	Отъемный, на 10 патронов
+Прицел	Обычно снайперский оптический (обычно 10x)
+<br>
+<br>
+💡 Особенности конструкции
+Один из первых серийных крупнокалиберных снайперских полуавтоматов.
+
+Использует мощнейший патрон .50 BMG — способен пробивать технику, стены, легкую броню.
+
+Оснащён дульным тормозом (масштабный "компенсатор отдачи") — помогает справиться с сильной отдачей.
+
+Имеет возможность установки оптики, тепловизора, ночного прицела.
+
+Используется для антиматериального поражения: выведение из строя радиостанций, радаров, транспортных средств.
+<br>
+<br>
+🔁 Модификации
+Модель	Описание
+M82A1	Стандартная полуавтоматическая версия
+M82A2	Версия с возможностью ведения огня с плеча (редкая)
+M107	Модернизированная версия, состоит на вооружении армии США
+XM500	Укороченный буллпап-прототип на основе M82
+<br>
+<br>
+🎖️ Боевое применение
+Использовалась армией США в:
+
+Войне в Персидском заливе
+
+Афганистане
+
+Ираке
+
+Других конфликтах XXI века
+
+Применяется армиями более чем 50 стран
+
+Часто используется спецподразделениями для уничтожения техники и оборудования
+
+
+
+</h3>
+<p><img src="https://images6.alphacoders.com/345/345672.jpg" class="gun-img"></p>
+     <img src="https://nationalinterest.org/wp-content/uploads/2021/12/Barret_M82_0.jpg" class="gun2-img">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr_c902pG8w5gy34-I00S2A2Yv9am4BFJfFg&s" class="gun2-img">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR62Y9VOQsykICtpuEBv0XexObDj22yK6ucdA&s" class="gun2-img">
+     <br>
+     <br>
+     <br>
+     <h2>Price: 7500$</h2>
+     <label></label>
+<select id="typeSelect">
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+  <option value="6">6</option>
+  <option value="7">7</option>
+  <option value="8">8</option>
+  <option value="9">9</option>
+  <option value="10">10</option>
+</select>
+     <button class="sumbit">ADD TO CARD</button>
+</body>
+<script src="javascrip/barrett.js"></script>
+
+    </head>
